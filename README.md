@@ -7,6 +7,9 @@
 ## Quick Start
 
 ```bash
+# Step 0 - Update and Upgrade
+sudo apt-get install && sudo apt-get upgrade -y
+
 # Step 1 — Run preflight checks (installs missing packages)
 sudo bash preflight.sh
 
